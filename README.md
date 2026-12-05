@@ -8,10 +8,6 @@ LIVE link :  https://employee-management-system-production-f44db524.up.railway.a
 
  
 <img width="1837" height="854" alt="Screenshot 2026-12-05 193226" src="https://github.com/user-attachments/assets/0afffc3d-68a4-40a7-a7f1-7ddae72e1a89" />
-<img width="1892" height="850" alt="Screenshot 2026-12-05 193326" src="https://github.com/user-attachments/assets/19f194fa-e7eb-4ea7-8118-77d501a14387" />
- 
- 
 <img width="1899" height="868" alt="Screenshot 2026-12-05 193307" src="https://github.com/user-attachments/assets/9b016d07-7a9b-4a40-a020-cc4ca8db3ea6" />
-<img width="1892" height="850" alt="Screenshot 2026-12-05 193326" src="https://github.com/user-attachments/assets/d795768e-931d-4a6b-8d4f-38d87b298b72" />
-  
+<img width="1892" height="850" alt="Screenshot 2026-12-05 193326" src="https://github.com/user-attachments/assets/19f194fa-e7eb-4ea7-8118-77d501a14387" />
  
