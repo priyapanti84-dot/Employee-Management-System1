@@ -6,7 +6,7 @@ Developed an Employee Management System using Java, Spring Boot, MySQL, and REST
 LIVE link :  https://employee-management-system-production-f44db524.up.railway.app
 
 
- <img width="1899" height="868" alt="Screenshot 2026-12-05 193307" src="https://github.com/user-attachments/assets/ed72f914-3a42-424c-be2b-41a6bbeb67d1" />
+ 
 <img width="1837" height="854" alt="Screenshot 2026-12-05 193226" src="https://github.com/user-attachments/assets/0afffc3d-68a4-40a7-a7f1-7ddae72e1a89" />
 <img width="1892" height="850" alt="Screenshot 2026-12-05 193326" src="https://github.com/user-attachments/assets/19f194fa-e7eb-4ea7-8118-77d501a14387" />
 <img width="1837" height="854" alt="Screenshot 2026-12-05 193226" src="https://github.com/user-attachments/assets/384c2457-659f-4b6e-8f39-5a61a88de9be" />
