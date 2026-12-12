@@ -69,17 +69,8 @@ Employee Records:
  Login Page:
   A login page should be provided to access the Employee Management System.
   Invalid usernames or passwords should display an appropriate error message.
-  1. Employee API endpoints
-Base URL: http://localhost:8080/api/v1/employees
-No.	HTTP Method	Endpoint	Function
-1	POST	/api/v1/employees	Add employee
-2	GET	/api/v1/employees	View all employees
-3	GET	/api/v1/employees/{empNo}	View employee by ID
-4	PUT	/api/v1/employees/{empNo}	Update employee
-5	DELETE	/api/v1/employees/{empNo}	Delete employee
-6	GET	/api/v1/employees/reports/prefix?letter=A	Search by name prefix
-7	GET	/api/v1/employees/reports/experience?years=2	Search by experience
-8	GET	/api/v1/employees/reports/salary?minSalary=20000	Search by minimum salary
+  
+ <img width="602" height="320" alt="Screenshot 2026-12-12 092453" src="https://github.com/user-attachments/assets/0b2a6b56-0847-4bb0-a59a-4b6f18975f2b" />
 
  
  
