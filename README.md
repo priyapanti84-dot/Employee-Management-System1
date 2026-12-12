@@ -70,8 +70,8 @@ Employee Records:
   A login page should be provided to access the Employee Management System.
   Invalid usernames or passwords should display an appropriate error message.
   
- 
-![Uploading Screenshot 2026-12-12 092453.png…]()
+ ![Uploading Screenshot 2026-12-12 092453.png…]()
+
 
  
  
