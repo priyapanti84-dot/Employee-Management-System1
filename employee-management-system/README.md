@@ -1,5 +1,8 @@
 # PeopleFlow — Employee Management System Pro
 
+Developed an Employee Management System using Java, Spring Boot, MySQL, and REST APIs to manage employee records, perform CRUD operations, and retrieve employee details efficiently.
+
+LIVE link : https://employee-management-system-production-f44db524.up.railway.app
 ## Requirements
 - Java 21
 - Maven 3.9+ (or use the Maven wrapper if you add one)
@@ -34,6 +37,12 @@ Existing employee-management API and CRUD/report features are retained. Login us
 
 
  <img width="602" height="320" alt="Screenshot 2026-12-12 092453" src="https://github.com/user-attachments/assets/3f44c355-2edc-4fa2-b66a-115b9f05297d" />
+project image 
+
+<img width="1899" height="868" alt="Screenshot 2026-12-05 193307" src="https://github.com/user-attachments/assets/e713a98e-5158-435a-a36e-264e1ece0fda" />
+<img width="1884" height="963" alt="Screenshot 2026-12-07 090904" src="https://github.com/user-attachments/assets/fc5ecd8a-c7ee-48af-8068-3bae4fea81c4" />
+
+<img width="1837" height="854" alt="Screenshot 2026-12-05 193226" src="https://github.com/user-attachments/assets/41ba40f7-0827-42f2-9444-1107500b4781" />
 
 
 
