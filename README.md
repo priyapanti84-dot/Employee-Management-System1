@@ -4,6 +4,9 @@ Developed an Employee Management System using Java, Spring Boot, MySQL, and REST
 
 LIVE link :  https://employee-management-system-production-f44db524.up.railway.app
 
+<img width="602" height="320" alt="Screenshot 2026-12-12 092453" src="https://github.com/user-attachments/assets/7aa487e2-4737-4b36-ab4c-b4ec79ccc10d" />
+
+
 Employee Name Validation:
 
   It should not accept numbers or special characters in the Employee Name field.
@@ -69,8 +72,7 @@ Employee Records:
  Login Page:
   A login page should be provided to access the Employee Management System.
   Invalid usernames or passwords should display an appropriate error message.
-  
- ![Uploading Screenshot 2026-12-12 092453.png…]()
+ 
 
 
  
