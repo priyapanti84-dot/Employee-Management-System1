@@ -32,6 +32,8 @@ Employee data is stored in a file-based H2 database at `./data/employeedb` (rela
 
 Existing employee-management API and CRUD/report features are retained. Login uses a Spring Security session.
 
-<img width="602" height="320" alt="Screenshot 2026-12-12 092453" src="https://github.com/user-attachments/assets/1a02d637-1182-40c9-8eec-2a786be4a9f5" />
+
+ <img width="602" height="320" alt="Screenshot 2026-12-12 092453" src="https://github.com/user-attachments/assets/3f44c355-2edc-4fa2-b66a-115b9f05297d" />
+
 
 
