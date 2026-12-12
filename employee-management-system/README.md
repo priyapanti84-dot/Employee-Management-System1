@@ -31,3 +31,7 @@ The same validations are applied by the backend, not only by the browser.
 Employee data is stored in a file-based H2 database at `./data/employeedb` (relative to the folder from which the application is started). It persists after the application is stopped and restarted. Keep the `data` folder when moving or backing up the project; deleting it removes the saved employee records.
 
 Existing employee-management API and CRUD/report features are retained. Login uses a Spring Security session.
+
+<img width="602" height="320" alt="Screenshot 2026-12-12 092453" src="https://github.com/user-attachments/assets/1a02d637-1182-40c9-8eec-2a786be4a9f5" />
+
+
